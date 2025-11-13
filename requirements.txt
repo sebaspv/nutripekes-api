@@ -1,0 +1,6 @@
+fastapi[all]
+uvicorn
+redis-om
+boto3
+isort
+black
