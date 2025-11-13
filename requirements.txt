@@ -1,6 +1,7 @@
 fastapi[all]
 uvicorn
 redis-om
+python-dotenv
 boto3
 isort
 black
