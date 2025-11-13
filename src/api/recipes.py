@@ -89,7 +89,7 @@ def get_recipe():
     try:
         r = Recipe.find().all()
         for rec in r:
-            rec.ingredients = ",".split(rec.ingredients[0])
+            rec.ingredients = rec.ingredients[0].split(",")
     except ResponseError:
         raise
     return r
